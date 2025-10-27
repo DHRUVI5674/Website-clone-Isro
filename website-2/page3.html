@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Tutor</title>
+    <link rel="icon" href="https://wallpapercave.com/wp/wp4981187.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .isro {
+            height: 300vh;
+            width: 100vw;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #174973;
+            height: 40px;
+            width: 100vw;
+            padding: 10px;
+            align-items: center;
+        }
+
+        nav ul {
+            background-color: #174973;
+            display: flex;
+            list-style-type: none;
+            gap: 10px;
+            font-size: 18px;
+            color: white;
+        }
+
+        .header {
+            height: 15vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .header img {
+            height: 12vh;
+            width: 80vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            height: 6vh;
+            border-bottom: 4px solid lightgray;
+            width: 100vw;
+            background-color: #174973;
+        }
+
+        #navbar {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            list-style-type: none;
+            background-color: #174973;
+            color: white;
+            font-size: 18px;
+        }
+
+        .navbar img {
+            height: 15px;
+            width: 15px;
+            padding-top: 3px;
+        }
+
+        .updates {
+            height: 10vh;
+            width: 100vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        #Search {
+            height: 25px;
+            width: 150px;
+            padding: 7px;
+            font-size: 16px;
+            border-radius: 15px;
+        }
+
+        #align {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .searchimg {
+            height: 20px;
+            width: 20px;
+        }
+
+        .video video {
+            height: 100vh;
+            width: 100%;
+        }
+
+        #accer {
+            z-index: 3;
+        }
+
+        #accer img {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            position: fixed;
+            top: 40vh;
+            left: 0;
+            z-index: 2;
+        }
+
+        .reference {
+            height: 52vh;
+            width: 100vw;
+            background-color: #020C44;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            font-size: 15px;
+            padding: 2vw;
+        }
+
+        #reference {
+            background-color: #020C44;
+            position: absolute;
+            top: 585vh;
+        }
+
+        .list {
+            display: flex;
+            gap: 30px;
+        }
+
+        .list ul {
+            list-style-type: none;
+            line-height: 45px;
+        }
+
+        address {
+            height: 16vh;
+            width: 25vw;
+            border-bottom: 5px solid white;
+            background-color: #174973;
+            font-style: normal;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .address h2 {
+            margin-bottom: 2vh;
+        }
+
+        #missions {
+            height: 40vh;
+            width: 15vw;
+        }
+
+        #lineheight {
+            margin-top: 10px;
+            line-height: 17px;
+        }
+
+        #lastupdate {
+            color: greenyellow;
+            display: flex;
+            justify-self: end;
+            align-self: center;
+            margin: -3vw 5vw 2vw 0;
+        }
+
+        #copyright {
+            height: 10vh;
+            color: white;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        .updates {
+            padding: 15px;
+            position: absolute;
+            top: 25.6vh;
+            z-index: 1;
+
+        }
+
+        .updates h3 {
+            color: yellow;
+            font-weight: 300;
+            display: flex;
+            justify-self: center;
+
+        }
+
+        #flash {
+            color: orange;
+        }
+
+        #dashedborder {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            top: 3vh;
+            z-index: 1;
+        }
+
+        #dashedborder span {
+            height: 4px;
+            width: 30px;
+            border: 4px solid blue;
+            z-index: 1;
+        }
+
+        .newsupdate {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .newsupdate h2 {
+            color: #020C44;
+            margin-bottom: 15px;
+        }
+
+        .newsupdate iframe {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        .newsupdate img {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        #span {
+            position: absolute;
+            bottom: 6vh;
+            width: 45vw;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        #span span {
+            height: 1vh;
+            width: 3vw;
+            border: 5px solid blue;
+        }
+
+        #arrowimg1 {
+            height: 45px;
+            width: 45px;
+            transform: rotate(90deg);
+            background-color: rgb(119, 119, 119);
+            position: absolute;
+            top: 20vh;
+            left: 52vw;
+        }
+
+        #arrowimg2 {
+            height: 45px;
+            width: 45px;
+            transform: rotate(-90deg);
+            background-color: rgb(119, 119, 119);
+            position: absolute;
+            top: 20vh;
+            right: 5vw;
+        }
+
+        #nevigateup {
+            position: sticky;
+            right: 20px;
+            bottom: 20px;
+            display: flex;
+            justify-self: flex-end;
+            height: 50px;
+            width: 50px;
+            border: 2px solid white;
+        }
+
+       #about{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #about ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #about ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(2):hover #about{
+             display: block;
+        }
+        #activities{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #activities ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #activities ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(3):hover #activities{
+             display: block;
+        }
+        #service{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+             height:500vh;
+            width:25vw;
+        }
+        #service ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #service ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(4):hover #service{
+             display: block;
+        }
+        #programs{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:15vw;
+        }
+        #programs ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #programs ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(5):hover #programs{
+             display: block;
+        }
+        #resourses{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:20vw;
+        }
+        #resourses ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #resourses ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(6):hover #resourses{
+             display: block;
+        }
+        #engagements{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:15vw;
+        }
+        #engagements ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #engagements ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(7):hover #engagements{
+             display: block;
+        }
+        .updates {
+            padding: 15px;
+            position:absolute;
+            top:25.6vh;
+            z-index: 10;
+        }
+
+        .updates h3 {
+            color: yellow;
+            font-weight: 300;
+            display: flex;
+            justify-self: center;
+
+        }
+
+        #flash {
+            color: orange;
+        }
+
+        #dashedborder {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            top: 3vh;
+            z-index: 1;
+        }
+
+        #dashedborder span {
+            height: 4px;
+            width: 30px;
+            border: 4px solid blue;
+            z-index: 1;
+        }
+        #about, #activities, #service, #programs, #resourses, #engagements {
+  position: absolute;
+  z-index: 20;
+}
+
+        table,
+        tr,
+        td,
+        th {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        th,td{
+            padding: 10px;
+        }
+        .spacetutor{
+            background-color: rgb(234, 234, 234);
+            height:540vh;
+            width:90vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-radius: 10px;
+        }
+        #space{
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+        }
+        #table p{
+            margin: -2vh 0 20px 0;
+            font-size: 17px;
+            font-weight:500;
+        }
+        #spacetutor{
+            position:absolute;
+            top:35vh;
+            background-color: #174973;
+            height:550vh;
+            width:100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        tr:nth-child(odd){
+            background-color: rgb(210, 210, 210);
+        }
+        #table{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 30px;
+        }
+        a{
+    text-decoration: none;
+    color: black;
+}
+#home{
+    color: white;
+}
+#home:hover{
+    color:orange;
+}
+#navbar li:hover{
+    color: orange;
+}
+    </style>
+</head>
+
+
+
+
+
+
+<body>
+    <div class="isro">
+        <div id="accer"><img src="https://www.isro.gov.in/media_isro/image/accer.png.webp" alt=""></div>
+        <nav>
+            <ul>
+                <li>English | </li>
+                <li>हिंदी | </li>
+                <li>Sitemap | </li>
+                <li>Contact us | </li>
+                <li>Feedback | </li>
+                <li>RTI | </li>
+                <li>Career | </li>
+                <li>Tender | </li>
+                <li>FAQ </li>
+            </ul>
+            <ul>
+                <li><img src="./Facebook.png" alt=""></li>
+                <li><img src="./Twitter.png" alt="" height="24px" width="24px"></li>
+                <li><img src="./Youtube.png" alt=""></li>
+                <li><img src="./Instagram.png" alt=""></li>
+                <li>A+</li>
+                <li>A</li>
+                <li>A-</li>
+                <li>Skip to main content</li>
+            </ul>
+        </nav>
+        <section>
+            <div class="header">
+                <img src="https://www.isro.gov.in/media_isro/image/isromainBanner_NSPD25.png.webp" alt="">
+            </div>
+            <div class="navbar">
+                <ul id="navbar">
+                    <li><a href="./index.html" id="home">Home</a></li>
+                    <li class="aboutli">About <img src="./Down_Arrow.png" alt="">
+                        <div id="about">
+                            <ul>
+                                <li id="home"><a href="./page2.html">Profile</a></li>
+                                <li>Vision-Mission-Objectives</li>
+                                <li>Citizen charter</li>
+                                <li>Organisation structure</li>
+                                <li>DoS Centers/uunits/enterprises</li>
+                                <li>Former Secretaries/Chairmen</li>
+                                <li>Space Commission</li>
+                                <li>Autonomous</li>
+                                <li>Genesis</li>
+                                <li>Timeline</li>
+                                <li>Who's who</li>
+                                <li>Contact us</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Activities <img src="./Down_Arrow.png" alt="">
+                        <div id="activities">
+                            <ul>
+                                <li>Missions accomplished</li>
+                                <li>Upcoming Missions</li>
+                                <li>Science</li>
+                                <li>Space Application</li>
+                                <li>Research & Development</li>
+                                <li>Gaganyaan</li>
+                                <li>Ground Segment activities</li>
+                                <li>Promotion & Authorisation</li>
+                                <li>International co-operation</li>
+                                <li>Capacity building</li>
+                                <li>Training</li>
+                                <li>Outreach</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Services <img src="./Down_Arrow.png" alt="">
+                        <div id="service">
+                            <ul>
+                                <li>Launch service</li>
+                                <li>Satellite: system,bus,sub-system,testing</li>
+                                <li>Mission support</li>
+                                <li>Ground system support</li>
+                                <li>Satellite Communication & lease of transponders</li>
+                                <li>Space based Earth observation: Bhuvan & Bhoonidhi</li>
+                                <li>Satellite Navigation services</li>
+                                <li>Meterological & Oceanographic Satellite Data</li>
+                                <li>Disaster Management: National & International</li>
+                                <li>Aerial Services & Digital Mapping</li>
+                                <li>North-East India region specific application Services</li>
+                                <li>VEDAS services</li>
+                                <li>Transfer Orbit Services</li>
+                                <li>Satellite aided search & rescue</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Programs <img src="./Down_Arrow.png" alt="">
+                        <div id="programs">
+                            <ul>
+                                <li>Academic courses</li>
+                                <li>Conference Grants</li>
+                                <li>Fellowships</li>
+                                <li>Space merchandise</li>
+                                <li>Space Tutor</li>
+                                <li>Space on wheels</li>
+                                <li>Student Satellite</li>
+                                <li>Technology Transfer</li>
+                                <li>UNNATI</li>
+                                <li>YUVIKA</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Resourses <img src="./Down_Arrow.png" alt="">
+                        <div id="resourses">
+                            <ul>
+                                <li>Atlases: River basin</li>
+                                <li>Bhuvan</li>
+                                <li>Database for Emergency Management</li>
+                                <li>FEAST Tool</li>
+                                <li>I-grasp</li>
+                                <li>Info for Climate & Environmrnt studies</li>
+                                <li>Landslide Atlas of India</li>
+                                <li>Meterology & Oceangraphic data</li>
+                                <li>Mobile Apps</li>
+                                <li>Monthly Summary of DOS</li>
+                                <li>MOSDAS</li>
+                                <li>NAVIC Time</li>
+                                <li>Publications</li>
+                                <li>School Bhuvan - NCERT</li>
+                                <li>Science Data</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Engagements <img src="./Down_Arrow.png" alt="">
+                        <div id="engagements">
+                            <ul>
+                                <li>Academia</li>
+                                <li>Ask an expert</li>
+                                <li>Educators</li>
+                                <li>Industry</li>
+                                <li>Internship & Projects</li>
+                                <li>Join ISRO</li>
+                                <li>Media</li>
+                                <li>Researchers</li>
+                                <li>Start-ups</li>
+                                <li>Students</li>
+                                <li>Training</li>
+                                <li>Visitors</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <div id="align">
+                    <input type="text" placeholder="search" id="Search">
+                    <img src="./Search.png" alt="" id="searchimg">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="updates">
+                <h3><span id="flash">Flash News:</span> Concluding Session - National Meet 2025, on Aug 22, 2025 at
+                    17:00</h3>
+                <div id="dashedborder">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div>
+
+            </div>
+        </section>
+        <section id="spacetutor">
+            <div class="spacetutor">
+                <div id="space">
+                    <h2>Space Tutor</h2>
+                    <h4>Home / Programmes/Space Tutor</h4>
+                </div>
+                <div id="table">
+                    <p>In tune with changing times, ISRO needs to play a vibrant role in ensuring the disseminating the
+                        enriched knowledge in space domain. In this context, several NGOs/ educational institutions have
+                        come up with their own framework, wherein interested students are encouraged to register with
+                        them and learn about space science & technology. Many of these agencies have “modules”,
+                        consisting of books and lab-works, co-existing with the regular classroom curriculum. Besides,
+                        there are digital content creators and online educators, making use of social media and mobile
+                        applications, striving to make the classrooms virtual.</p>
+                    <table>
+                        <tr>
+                            <th colspan="3">
+                                List of ISRO’s Registered Space Tutor
+                            </th>
+                        </tr>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Space Tutor</th>
+                            <th>State/ Union Territory</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Abyom SpaceTech and Defence Private Limited</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Ashoka Education Foundation</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Explore The Space</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Excel Public School</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Open Space Foundation (OSF)</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>IROBOCHAKRA</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>NASO Educational Society</td>
+                            <td>Telangana</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Scientific Temperament</td>
+                            <td>Assam</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Suresh Naik</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>STEM & Space</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Tanmaye’s Amazing Space</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Worldserve</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Indo Science Education Trust</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Creactive Team</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>NATSPACE</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>16</td>
+                            <td>Gokuldas public school</td>
+                            <td>Madhya Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>17</td>
+                            <td>Sastra deemed university</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>18</td>
+                            <td>Trinity college of engineering</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>19</td>
+                            <td>Spartificial Innovations Private Limited</td>
+                            <td>Rajasthan</td>
+                        </tr>
+                        <tr>
+                            <td>20</td>
+                            <td>Gujarat Council on Science and Technology</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>21</td>
+                            <td>Society of pollution & Environmental Conservation Scientists</td>
+                            <td>Uttarakhand</td>
+                        </tr>
+                        <tr>
+                            <td>22</td>
+                            <td>Federal Institute of Science and Technology, Angamaly</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>23</td>
+                            <td>Himalayan Space Centre</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>24</td>
+                            <td>Vyomika Space Pvt. Ltd</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>25</td>
+                            <td>Love Ram Karya</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>26</td>
+                            <td>Kalpana Youth Foundation</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>27</td>
+                            <td>Society for Space Education, Research and Development (SSERD)</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>28</td>
+                            <td>Smartcircuits Innovation Pvt Ltd</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>29</td>
+                            <td>Mankutimma Studios Pvt. Ltd</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>30</td>
+                            <td>Nabhodarshan – Ahmadabad Planetarium</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>31</td>
+                            <td>Dynami Technologies Private Limited</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>32</td>
+                            <td>FunEdu Kits and Toys Pvt. Ltd</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>33</td>
+                            <td>Gokaraju Rangaraju Institute of Engineering and Technology</td>
+                            <td>Telangana</td>
+                        </tr>
+                        <tr>
+                            <td>34</td>
+                            <td>Global Aero Sports</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>35</td>
+                            <td>Shantiniketan Trust School Bangalore</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>36</td>
+                            <td>Skywatching Workshop</td>
+                            <td>West Bengal</td>
+                        </tr>
+                        <tr>
+                            <td>37</td>
+                            <td>SSSS Group of Schools and Colleges</td>
+                            <td>Punjab</td>
+                        </tr>
+                        <tr>
+                            <td>38</td>
+                            <td>Vikram A Sarabhai Community Science Centre (VASCSC)</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>39</td>
+                            <td>Young Tinker Educational Foundation</td>
+                            <td>Odisha</td>
+                        </tr>
+                        <tr>
+                            <td>40</td>
+                            <td>Ladakh Science Foundation</td>
+                            <td>Ladakh</td>
+                        </tr>
+                        <tr>
+                            <td>41</td>
+                            <td>Helium Learning Lab</td>
+                            <td>Haryana</td>
+                        </tr>
+                        <tr>
+                            <td>42</td>
+                            <td>Vaayusastra Aersoapce Private Limited</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>43</td>
+                            <td>Paradox Sonic Space Research Association</td>
+                            <td>Jammu & Kashmir</td>
+                        </tr>
+                        <tr>
+                            <td>44</td>
+                            <td>Spacetrix Aerospace Pvt. Ltd</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>45</td>
+                            <td>Gravity Science Foundation</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>46</td>
+                            <td>Rajadhani Institute of Engineering and Technology</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>47</td>
+                            <td>Vymanik Aerospace Technologies Pvt. Ltd</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>48</td>
+                            <td>Wisdom High International School</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>49</td>
+                            <td>Poorna Vidya Trust</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>50</td>
+                            <td>SDRO Space Academy</td>
+                            <td>Haryana</td>
+                        </tr>
+                        <tr>
+                            <td>51</td>
+                            <td>Amrutvanahini College of Engineering</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>52</td>
+                            <td>Thakur College of Engineering and technology</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>53</td>
+                            <td>Brahmastra Aerospace & Defence Pvt Ltd</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>54</td>
+                            <td>Centre for STEM & Space Science</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>55</td>
+                            <td>Dhankesh and Baikoo Edutech Pvt. Ltd</td>
+                            <td>Bihar</td>
+                        </tr>
+                        <tr>
+                            <td>56</td>
+                            <td>Astronomy club</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>57</td>
+                            <td>Space Development Nexus</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>58</td>
+                            <td>Spaceport India Foundation</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>59</td>
+                            <td>Saare Tare Xameen Par Trust</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>60</td>
+                            <td>Robomax India Robotics</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>61</td>
+                            <td>R P Gogate College of Arts & Science and R V Jogalekar College of Commerce</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>62</td>
+                            <td>Astro Roxy</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>63</td>
+                            <td>UL Space Club</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>64</td>
+                            <td>EarthSight Foundation Pvt Ltd</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>65</td>
+                            <td>Space Science Learning Club</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>66</td>
+                            <td>NPHSAT Systems Pvt Ltd</td>
+                            <td>Andhra Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>67</td>
+                            <td>IDYMS Foundation</td>
+                            <td>Bihar</td>
+                        </tr>
+                        <tr>
+                            <td>68</td>
+                            <td>VISAT Engineering College</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>69</td>
+                            <td>Orbitx India Aerospace Private Limited</td>
+                            <td>Rajasthan</td>
+                        </tr>
+                        <tr>
+                            <td>70</td>
+                            <td>Spark Astronomy</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>71</td>
+                            <td>Transcend Satellite Technology LLP</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>72</td>
+                            <td>Bhramann Educational Services Private Ltd</td>
+                            <td>Uttarakhand</td>
+                        </tr>
+                        <tr>
+                            <td>73</td>
+                            <td>Lab of Future - SARS Technology & Innovation Private Ltd</td>
+                            <td>Rajasthan</td>
+                        </tr>
+                        <tr>
+                            <td>74</td>
+                            <td>Whizrobo Private Ltd</td>
+                            <td>Punjab</td>
+                        </tr>
+                        <tr>
+                            <td>75</td>
+                            <td>IDSS Space Society</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>76</td>
+                            <td>India Space Week</td>
+                            <td>New Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>77</td>
+                            <td>Space India New</td>
+                            <td>Delhi</td>
+                        </tr>
+                        <tr>
+                            <td>78</td>
+                            <td>Scientific Platforms And Cosmic Explorations (SPACE)</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>79</td>
+                            <td>Mindstix Foundation Trust</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>80</td>
+                            <td>Delhi Public School</td>
+                            <td>Chhattisgarh</td>
+                        </tr>
+                        <tr>
+                            <td>81</td>
+                            <td>Saintgits College of Engineering</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>82</td>
+                            <td>Navars Edutech Private Ltd</td>
+                            <td>Telangana</td>
+                        </tr>
+                        <tr>
+                            <td>83</td>
+                            <td>Rover Udaan</td>
+                            <td>Haryana</td>
+                        </tr>
+                        <tr>
+                            <td>84</td>
+                            <td>Society for Promoting Rationality (SPRAT)</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>85</td>
+                            <td>Amal Jyothi College of Engineering</td>
+                            <td>Kerala</td>
+                        </tr>
+                        <tr>
+                            <td>86</td>
+                            <td>Indian Space Vault and Research</td>
+                            <td>Odisha</td>
+                        </tr>
+                        <tr>
+                            <td>87</td>
+                            <td>Motive in Motion (MNM) Associate's</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>88</td>
+                            <td>Spacezone India Private Ltd</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>89</td>
+                            <td>Infinitum Learning Private Ltd</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>90</td>
+                            <td>Vratino Technologies Private Ltd</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>91</td>
+                            <td>The Indian Public School, Chennai-North</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>92</td>
+                            <td>Esromagica Spacetech Private Ltd</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>93</td>
+                            <td>Vivruti</td>
+                            <td>Gujarat</td>
+                        </tr>
+                        <tr>
+                            <td>94</td>
+                            <td>Saviour Innovent Mass Charitable Organising (SIMCO) Foundation</td>
+                            <td>Maharashtra</td>
+                        </tr>
+                        <tr>
+                            <td>95</td>
+                            <td>LMES Academy Private Ltd</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>96</td>
+                            <td>Aeroin SpaceTech Private Limited</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>97</td>
+                            <td>Army Public School</td>
+                            <td>Assam</td>
+                        </tr>
+                        <tr>
+                            <td>98</td>
+                            <td>Aryabhata Mobile Planetarium</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>99</td>
+                            <td>Astrospace Research Cube (OPC) Private Limited</td>
+                            <td>Uttar Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td>100</td>
+                            <td>Bharti Foundation</td>
+                            <td>Haryana</td>
+                        </tr>
+                        <tr>
+                            <td>101</td>
+                            <td>Christwood School</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>Dingrastro Club</td>
+                            <td>Punjab</td>
+                        </tr>
+                        <tr>
+                            <td>103</td>
+                            <td>Framewirk Internet (OPC) Private Limited (Agnirva.com)</td>
+                            <td>Karnataka</td>
+                        </tr>
+                        <tr>
+                            <td>104</td>
+                            <td>Harpy Aerospace Private Limited</td>
+                            <td>Tamil Nadu</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="reference">
+            <div class="reference">
+                <div class="address">
+                    <h2>Address</h2>
+                    <address>
+                        ISRO Headquarters, Antariksh Bhavan, New BEL Road<br>
+                        Bengaluru-560 094 <br>
+
+                        Phone: +91 80 22172294 / 96 <br>
+                        Email: isropr[at]isro[dot]gov[dot]in <br>
+                    </address>
+                </div>
+                <div class="list">
+                    <ul>
+
+                        <li>> RTI</li>
+                        <li>> Feedback</li>
+                        <li>> Contact us</li>
+                        <li>> FAQ</li>
+                        <li>> Website Policy</li>
+                        <li>> Copyright Policy</li>
+                        <li id="lineheight">> NM2.0 & NSpD2025 <br> Programme Schedule</li>
+                    </ul>
+                    <ul>
+                        <li>> Hyper Linking Policy</li>
+                        <li>> Terms of Use</li>
+                        <li>> Archives</li>
+                        <li>> Web Information Manager</li>
+                        <li>> Space Policy</li>
+                        <li>> Parliament Questions</li>
+                        <li>> PIB</li>
+                    </ul>
+                    <ul>
+                        <li>> e-Saral Hindi Vakyakosh</li>
+                        <li>> Related links</li>
+                        <li id="lineheight">> Check Your 7th CPC <br> Pension Revision Status</li>
+                        <li>> Pensioners' Portal</li>
+                        <li>> Site Map</li>
+                        <li>> Help</li>
+                    </ul>
+                </div>
+                <div id="missions">
+                    <img src="https://www.isro.gov.in/media_isro/image/indiagov_logo.jpg.webp" alt="" height="30px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/india_code_logo.jpg.webp" alt="" height="50px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/logo_IYC25.png" alt="" height="70px"
+                        width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/STQC.jpg.webp" alt="" height="70px" width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Chandrayaan3LogoVector.png" alt=""
+                        height="60px" width="140px">
+                </div>
+            </div>
+            <div id="lastupdate">
+                <span>Last updated on : Sat Oct 18 2025 19:58:22 GMT+0530 (India Standard Time)</span>
+            </div>
+            <div id="copyright">
+                <h4>© Copyright 2023 <b>ISRO</b>. All Rights Reserved</h4>
+                <h5>Designed by CITG/MSA VSSC/ISRO
+                </h5>
+            </div>
+
+            <div id="nevigateup">
+                <img src="./Up-arrow.png" alt="">
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Space Research Organisation</title>
+   <link rel="icon"  href="https://wallpapercave.com/wp/wp4981187.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .isro {
+            height: 300vh;
+            width: 100vw;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #174973;
+            height: 40px;
+            width: 100vw;
+            padding: 10px;
+            align-items: center;
+        }
+
+        nav ul {
+            background-color: #174973;
+            display: flex;
+            list-style-type: none;
+            gap: 10px;
+            font-size: 18px;
+            color: white;
+        }
+
+        .header {
+            height: 15vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .header img {
+            height: 12vh;
+            width: 80vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            height: 6vh;
+            border-bottom: 4px solid lightgray;
+            width: 100vw;
+            background-color: #174973;
+            z-index: 10;
+        }
+
+        #navbar {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            list-style-type: none;
+            background-color: #174973;
+            color: white;
+            font-size: 18px;
+        }
+
+        .navbar img {
+            height: 15px;
+            width: 15px;
+            padding-top: 3px;
+        }
+
+        .updates {
+            height: 10vh;
+            width: 100vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        #Search {
+            height: 25px;
+            width: 150px;
+            padding: 7px;
+            font-size: 16px;
+            border-radius: 15px;
+        }
+
+        #align {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .searchimg {
+            height: 20px;
+            width: 20px;
+        }
+
+        .video video {
+            height: 100vh;
+            width: 100%;
+        }
+
+        #accer {
+            z-index: 3;
+        }
+
+        #accer img {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            position: fixed;
+            top: 40vh;
+            left: 0;
+           z-index:2;
+        }
+
+        .Accessibility img {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            top: 40vh;
+            right: 0;
+            z-index:2;
+        }
+
+        .Accessibility img:nth-child(2) {
+            top: 47vh;
+            right: 0;
+        }
+
+        .Accessibility img:nth-child(3) {
+            top: 54vh;
+            right: 0;
+        }
+
+        .Accessibility img:nth-child(4) {
+            top: 61vh;
+            right: 0;
+        }
+        #alignvideonav{
+            height:10vh;
+            width:100vw;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            position: relative;
+            bottom: 12vh;
+        }
+
+        .videonav{
+            height: 6vh;
+            width: 20vw;
+            border-radius: 10px;
+            text-align: center;
+            padding: 2vh;
+            background-color: rgb(92, 92, 255);
+            color: white;
+        }
+        #gapfill{
+            background-color: #020C44;
+        }
+
+        .newsupdate {
+            height: 40vh;
+            width: 100vw;
+            background-color: #C9D8FA;
+            position: relative;
+            top: -3vh;
+            z-index: 1;
+        }
+
+        .portal {
+            height: 20vh;
+            width: 100vw;
+            background-color: #020C44;
+            position: relative;
+            top: -3vh;
+            display: flex;
+            justify-content: space-evenly;
+            color: white;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .portal img {
+            height: 70px;
+            width: 70px;
+            border-radius: 50px;
+            border: 3px solid rgb(14, 128, 166);
+        }
+
+        .portal h3 {
+            display: flex;
+            justify-self: center;
+            font-size: 16px;
+            font-weight: 300;
+        }
+
+        #portal h2 {
+            position: relative;
+            top: -3vh;
+            background-color: #020C44;
+            color: white;
+            padding: 15px;
+        }
+
+        .recentupdates img {
+            height: 43vh;
+            width: 23vw;
+        }
+
+        .recentupdates h2 {
+            height: 5vh;
+            width: 100vw;
+            margin-left: 1.5vw;
+        }
+
+        .group {
+            height: 50vh;
+            width: 97vw;
+            display: flex;
+            justify-content: center;
+            justify-self: center;
+            gap: 10px;
+            align-items: center;
+            background-color: white;
+            border-top: 3px solid blue;
+            box-shadow: 0px 0px 200px 30px rgb(229, 229, 229);
+        }
+        .animation{
+            position: relative;
+            height: 90px;
+            width: 80px;
+              transform-style: preserve-3d;
+            animation: animate 20s linear infinite;
+            display: flex;
+            justify-self: center;
+            align-self: center;
+        }
+        @keyframes animate{
+            0%{
+                  transform: perspective(2500px) rotateY(0deg);
+            }
+            100%{
+                   transform: perspective(2500px) rotateY(360deg);
+            }
+        }
+        
+       .animation span{
+        position: absolute;
+        top:0;
+        left:0;
+        width:100%;
+        height:100%;
+        transform-origin: center;
+        transform-style: preserve-3d;
+        transform: rotateY(calc(var(--i) * 15deg)) translateZ(330px);
+        /* -webkit-box-reflect: below 0px linear-gradient(transparent,transparent,#0004); */
+       }
+       .animation span img{
+        top:0;
+        left:0;
+        width: 100%;
+        height: 100%;
+        border:1px solid white;
+        object-fit: cover;
+       }
+
+        .group img {
+            display: flex;
+        }
+
+        .Centres {
+            height: 30vh;
+            display: flex;
+            width: 100vw;
+            background-color: #020C44;
+            color: white;
+            gap:5vw;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .Centres h2{
+            margin-bottom: 30px;
+            display: flex;
+            justify-self: center;
+        }
+
+        .Centres img {
+            height: 90px;
+            width: 80px;
+            border: 1px solid yellow;
+            border-radius: 3px;
+        }
+        #usefullinks {
+            height: 20vh;
+            width: 100vw;
+            background-color: purple;
+            color: white;
+            padding: 2vw;
+        }
+
+
+        .usefullinks ul {
+            display: flex;
+            color: white;
+            list-style-type: none;
+            justify-self: center;
+            gap: 10px;
+            align-self: center;
+        }
+
+        .usefullinks ul li {
+            height: 5vh;
+            width: auto;
+            padding: 10px 30px 7px 30px;
+            background-color: rgb(190, 143, 56);
+            color: white;
+            border-radius: 20px;
+            font-size: 18px;
+        }
+
+        #yellow {
+            background-color: yellow;
+            color: black;
+        }
+
+        .reference {
+            height: 52vh;
+            width: 100vw;
+            background-color: #020C44;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            font-size: 15px;
+            padding: 2vw;
+        }
+
+        #reference {
+            background-color: #020C44;
+        }
+
+        .list {
+            display: flex;
+            gap: 30px;
+        }
+
+        .list ul {
+            list-style-type: none;
+            line-height: 45px;
+        }
+
+        address {
+            height: 16vh;
+            width: 25vw;
+            border-bottom: 5px solid white;
+            background-color: #174973;
+            font-style: normal;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .address h2 {
+            margin-bottom: 2vh;
+        }
+
+        #missions {
+            height: 40vh;
+            width: 15vw;
+        }
+
+        #lineheight {
+            margin-top: 10px;
+            line-height: 17px;
+        }
+
+        #lastupdate {
+            color: greenyellow;
+            display: flex;
+            justify-self: end;
+            align-self: center;
+            margin: -3vw 5vw 2vw 0;
+        }
+
+        #copyright {
+            height: 10vh;
+            color: white;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        .newsupdate {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .newsupdate h2 {
+            color: #020C44;
+            margin-bottom: 15px;
+        }
+
+        .newsupdate iframe {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        .newsupdate img {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        #span {
+            position: absolute;
+            bottom: 6vh;
+            width: 45vw;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        #span span {
+            height: 1vh;
+            width: 3vw;
+            border: 5px solid blue;
+        }
+        #arrowimg1{
+            height:45px;
+            width:45px;
+            transform: rotate(90deg);
+            background-color: rgb(119, 119, 119);
+            position:absolute;
+            top:20vh;
+            left:52vw;
+        }
+         #arrowimg2{
+            height:45px;
+            width:45px;
+            transform: rotate(-90deg);
+            background-color: rgb(119, 119, 119);
+            position:absolute;
+            top:20vh;
+            right:5vw;
+        }
+        #nevigateup{
+            position:sticky;
+            right:20px;
+            bottom:20px;
+            display: flex;
+            justify-self: flex-end;
+            height:50px;
+            width:50px;
+            border: 2px solid white;
+        }
+        #about{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #about ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #about ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(2):hover #about{
+             display: block;
+        }
+        #activities{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #activities ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #activities ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(3):hover #activities{
+             display: block;
+        }
+        #service{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+             height:500vh;
+            width:25vw;
+        }
+        #service ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #service ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(4):hover #service{
+             display: block;
+        }
+        #programs{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:15vw;
+        }
+        #programs ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #programs ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(5):hover #programs{
+             display: block;
+        }
+        #resourses{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:20vw;
+        }
+        #resourses ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #resourses ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(6):hover #resourses{
+             display: block;
+        }
+        #engagements{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:15vw;
+        }
+        #engagements ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #engagements ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(7):hover #engagements{
+             display: block;
+        }
+        .updates {
+            padding: 15px;
+            position:absolute;
+            top:25.6vh;
+            z-index: 10;
+        }
+
+        .updates h3 {
+            color: yellow;
+            font-weight: 300;
+            display: flex;
+            justify-self: center;
+
+        }
+
+        #flash {
+            color: orange;
+        }
+
+        #dashedborder {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            top: 3vh;
+            z-index: 1;
+        }
+
+        #dashedborder span {
+            height: 4px;
+            width: 30px;
+            border: 4px solid blue;
+            z-index: 1;
+        }
+        #about, #activities, #service, #programs, #resourses, #engagements {
+  position: absolute;
+  z-index: 20;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#home{
+    color: white;
+}
+#home:hover{
+    color:orange;
+}
+#navbar li:hover{
+    color: orange;
+}
+
+    </style>
+</head>
+
+
+
+        
+   
+
+<body>
+    <div class="isro">
+        <div id="accer"><img src="https://www.isro.gov.in/media_isro/image/accer.png.webp" alt=""></div>
+        <div class="Accessibility">
+            <img src="https://www.isro.gov.in/media_isro/image/BhuvanAndExpert/new/NSpD_logo25.png" alt="">
+            <img src="https://www.isro.gov.in/media_isro/image/BhuvanAndExpert/new/contact.jpg.webp" alt="">
+            <img src="https://www.isro.gov.in/media_isro/image/BhuvanAndExpert/new/askanexpert.png.webp" alt="">
+            <img src="https://www.isro.gov.in/media_isro/image/BhuvanAndExpert/new/feedback.jpg.webp" alt="">
+        </div>
+        <nav>
+            <ul>
+                <li>English | </li>
+                <li>हिंदी | </li>
+                <li>Sitemap | </li>
+                <li>Contact us | </li>
+                <li>Feedback | </li>
+                <li>RTI | </li>
+                <li>Career | </li>
+                <li>Tender | </li>
+                <li>FAQ </li>
+            </ul>
+            <ul>
+                <li><img src="./Facebook.png" alt=""></li>
+                <li><img src="./Twitter.png" alt="" height="24px" width="24px"></li>
+                <li><img src="./Youtube.png" alt=""></li>
+                <li><img src="./Instagram.png" alt=""></li>
+                <li>A+</li>
+                <li>A</li>
+                <li>A-</li>
+                <li>Skip to main content</li>
+            </ul>
+        </nav>
+        <section>
+            <div class="header">
+                <img src="https://www.isro.gov.in/media_isro/image/isromainBanner_NSPD25.png.webp" alt="">
+            </div>
+            <div class="navbar">
+                <ul id="navbar">
+                    <li><a href="./Website_2(isro).html" id="home">Home</a></li>
+                    <li class="aboutli">About <img src="./Down_Arrow.png" alt=""><div id="about">
+                        <ul>
+                            <li><a href="./page2.html">profile</a></li>
+                            <li>Vision-Mission-Objectives</li>
+                            <li>Citizen charter</li>
+                            <li>Organisation structure</li>
+                            <li>DoS Centers/uunits/enterprises</li>
+                            <li>Former Secretaries/Chairmen</li>
+                            <li>Space Commission</li>
+                            <li>Autonomous</li>
+                            <li>Genesis</li>
+                            <li>Timeline</li>
+                            <li>Who's who</li>
+                            <li>Contact us</li>
+                        </ul>
+                    </div></li>
+                    <li>Activities <img src="./Down_Arrow.png" alt=""><div id="activities">
+                        <ul>
+                            <li>Missions accomplished</li>
+                            <li>Upcoming Missions</li>
+                            <li>Science</li>
+                            <li>Space Application</li>
+                            <li>Research & Development</li>
+                            <li>Gaganyaan</li>
+                            <li>Ground Segment activities</li>
+                            <li>Promotion & Authorisation</li>
+                            <li>International co-operation</li>
+                            <li>Capacity building</li>
+                            <li>Training</li>
+                            <li>Outreach</li>
+                        </ul>
+                    </div></li>
+                    <li>Services <img src="./Down_Arrow.png" alt=""><div id="service">
+                        <ul>
+                            <li>Launch service</li>
+                            <li>Satellite: system,bus,sub-system,testing</li>
+                            <li>Mission support</li>
+                            <li>Ground system support</li>
+                            <li>Satellite Communication & lease of transponders</li>
+                            <li>Space based Earth observation: Bhuvan & Bhoonidhi</li>
+                            <li>Satellite Navigation services</li>
+                            <li>Meterological & Oceanographic Satellite Data</li>
+                            <li>Disaster Management: National & International</li>
+                            <li>Aerial Services & Digital Mapping</li>
+                            <li>North-East India region specific application Services</li>
+                            <li>VEDAS services</li>
+                            <li>Transfer Orbit Services</li>
+                            <li>Satellite aided search & rescue</li>
+                        </ul>
+                    </div></li>
+                    <li>Programs <img src="./Down_Arrow.png" alt=""><div id="programs">
+                        <ul>
+                            <li>Academic courses</li>
+                            <li>Conference Grants</li>
+                            <li>Fellowships</li>
+                            <li>Space merchandise</li>
+                            <li><a href="./page3.html">Space Tutor</a></li>
+                            <li>Space on wheels</li>
+                            <li>Student Satellite</li>
+                            <li>Technology Transfer</li>
+                            <li>UNNATI</li>
+                            <li>YUVIKA</li>
+                        </ul>
+                    </div></li>
+                    <li>Resourses <img src="./Down_Arrow.png" alt="">
+                    <div id="resourses">
+                        <ul>
+                            <li>Atlases: River basin</li>
+                            <li>Bhuvan</li>
+                            <li>Database for Emergency Management</li>
+                            <li>FEAST Tool</li>
+                            <li>I-grasp</li>
+                            <li>Info for Climate & Environmrnt studies</li>
+                            <li>Landslide Atlas of India</li>
+                            <li>Meterology & Oceangraphic data</li>
+                            <li>Mobile Apps</li>
+                            <li>Monthly Summary of DOS</li>
+                            <li>MOSDAS</li>
+                            <li>NAVIC Time</li>
+                            <li>Publications</li>
+                            <li>School Bhuvan - NCERT</li>
+                            <li>Science Data</li>
+                        </ul>
+                    </div></li>
+                    <li>Engagements <img src="./Down_Arrow.png" alt="">
+                    <div id="engagements">
+                        <ul>
+                            <li>Academia</li>
+                            <li>Ask an expert</li>
+                            <li>Educators</li>
+                            <li>Industry</li>
+                            <li>Internship & Projects</li>
+                            <li>Join ISRO</li>
+                            <li>Media</li>
+                            <li>Researchers</li>
+                            <li>Start-ups</li>
+                            <li>Students</li>
+                            <li>Training</li>
+                            <li>Visitors</li>
+                        </ul>
+                    </div></li>
+                </ul>
+                <div id="align">
+                    <input type="text" placeholder="search" id="Search">
+                    <img src="./Search.png" alt="" id="searchimg">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="updates">
+                <h3><span id="flash">Flash News:</span> Concluding Session - National Meet 2025, on Aug 22, 2025 at
+                    17:00</h3>
+                <div id="dashedborder">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+        <section id="gapfill">
+            <div class="video">
+                <video autoplay muted loop controls>
+                    <source src="https://www.isro.gov.in/media_isro/video/GSLV_F16_NISAR_Mission_ind.webm">
+                </video>
+                <div id="alignvideonav">
+                    <span class="videonav">PRESS RELEASE</span>
+                    <span class="videonav">CAREERS</span>
+                    <span class="videonav">STUDENTS</span>
+                    <span class="videonav">TENDERS</span>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="newsupdate">
+                <div>
+                    <h2>Latest News</h2>
+                    <iframe src="./news.html" frameborder="0"></iframe>
+                </div>
+                <div>
+                    <h2>Highlights</h2>
+                    <div><img src="https://www.isro.gov.in/media_isro/image/index/Highlights/nspd_high260825.png.webp"
+                            alt="">
+                        <div><img src="./Down_Arrow.png" alt=""id="arrowimg1"><img src="./Down_Arrow.png" alt="" id="arrowimg2"></div>
+                        <div id="span">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="portal">
+            <h2>ISRO Portals</h2>
+            <div class="portal">
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/igrasp.png.webp" alt="">
+                    <h3>I-Grasp</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/stem.png.webp" alt="">
+                    <h3>ISRO STEM</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/spark.png.webp" alt="">
+                    <h3>SPARK</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/mosdac.jpg.webp" alt="">
+                    <h3>MOSDAC</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/issdc.png.webp" alt="">
+                    <h3>ISSDC</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/bhoonidhi.png.webp" alt="">
+                    <h3>Bhoovini</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/bhuvan.png.webp" alt="">
+                    <h3>Bhuvan</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/vedas.png.webp" alt="">
+                    <h3>VEDAS</h3>
+                </div>
+                <div>
+                    <img src="https://www.isro.gov.in/media_isro/image/hormenu/isro1.png.webp" alt="">
+                    <h3>NDEM</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="recentupdates">
+                <h2>Recent Upadtes</h2>
+                <div class="group">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Recent/gslvf16_rec.png.webp" alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Recent/pslvc61_recent.jpg" alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Recent/gslvf15_rec.png" alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Recent/spadex_rec.png.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="Centres">
+                <div>
+                    <h2>Autonomous bodies</h2>
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/PRL-new_small.jpg.webp"
+                        alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/narl_small.jpg.webp" alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/nesac_small.png.webp" alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/iist_small.png.webp" alt="">
+                </div>
+                <div>
+                <div><h2 id="translate">ISRO Centres & Units</h2></div>
+               <div class="animation">
+                    <span style="--i: 1"><img src="https://www.isro.gov.in/media_isro/image/centreimages/SHAR.jpg.webp" alt=""></span>
+                    <span style="--i: 2"><img src="https://www.isro.gov.in/media_isro/image/centreimages/nrsc.jpg.webp" alt=""></span>
+                    <span style="--i: 3"><img src="https://www.isro.gov.in/media_isro/image/centreimages/sac.jpg.webp" alt=""></span>
+                    <span style="--i: 4"><img src="https://www.isro.gov.in/media_isro/image/centreimages/MCF.png.webp" alt=""></span>
+                    <span style="--i: 5"><img src="https://www.isro.gov.in/media_isro/image/centreimages/VSSC.jpg.webp" alt=""></span>
+                    <span style="--i: 6"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IPRC.jpg.webp" alt=""></span>
+                    <span style="--i: 7"><img src="https://www.isro.gov.in/media_isro/image/centreimages/isroHQs.jpg.webp" alt=""></span>
+                    <span style="--i: 8"><img src="https://www.isro.gov.in/media_isro/image/centreimages/ursc.jpg.webp" alt=""></span>
+                    <span style="--i: 9"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IISU.jpg.webp" alt=""></span>
+                    <span style="--i: 10"><img src="https://www.isro.gov.in/media_isro/image/centreimages/nrsc.jpg.webp" alt=""></span>
+                    <span style="--i: 11"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IIRS.png.webp" alt=""></span>
+                    <span style="--i: 12"><img src="https://www.isro.gov.in/media_isro/image/centreimages/istrac.jpg.webp" alt=""></span>
+                    <span style="--i: 13"><img src="https://www.isro.gov.in/media_isro/image/centreimages/MCF.png.webp" alt=""></span>
+                    <span style="--i: 14"><img src="https://www.isro.gov.in/media_isro/image/centreimages/VSSC.jpg.webp" alt=""></span>
+                    <span style="--i: 15"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IPRC.jpg.webp" alt=""></span>
+                    <span style="--i: 16"><img src="https://www.isro.gov.in/media_isro/image/centreimages/nrsc.jpg.webp" alt=""></span>
+                    <span style="--i: 17"><img src="https://www.isro.gov.in/media_isro/image/centreimages/isroHQs.jpg.webp" alt=""></span>
+                    <span style="--i: 18"><img src="https://www.isro.gov.in/media_isro/image/centreimages/ursc.jpg.webp" alt=""></span>
+                    <span style="--i: 19"><img src="https://www.isro.gov.in/media_isro/image/centreimages/VSSC.jpg.webp" alt=""></span>
+                    <span style="--i: 20"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IPRC.jpg.webp" alt=""></span>
+                    <span style="--i: 21"><img src="https://www.isro.gov.in/media_isro/image/centreimages/sac.jpg.webp" alt=""></span>
+                    <span style="--i: 22"><img src="https://www.isro.gov.in/media_isro/image/centreimages/MCF.png.webp" alt=""></span>
+                     <span style="--i: 23"><img src="https://www.isro.gov.in/media_isro/image/centreimages/IIRS.png.webp" alt=""></span>
+                    <span style="--i: 24"><img src="https://www.isro.gov.in/media_isro/image/centreimages/istrac.jpg.webp" alt=""></span>
+                </div>
+                </div>
+
+                <div>
+                    <h2>IN-SPACe NSIL</h2>
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/inspace_large.jpg.webp"
+                        alt="">
+                    <img src="https://www.isro.gov.in/media_isro/image/centreimages/bodies/NSIL_large.jpg.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <section id="usefullinks">
+            <h2>Useful Links</h2>
+            <div class="usefullinks">
+                <ul>
+                    <li>Related Links</li>
+                    <li>Government Portal</li>
+                    <li>Report</li>
+                    <li>Policies</li>
+                    <li id="yellow">All</li>
+                </ul>
+        </section>
+        <section id="reference">
+            <div class="reference">
+                <div class="address">
+                    <h2>Address</h2>
+                    <address>
+                        ISRO Headquarters, Antariksh Bhavan, New BEL Road<br>
+                        Bengaluru-560 094 <br>
+
+                        Phone: +91 80 22172294 / 96 <br>
+                        Email: isropr[at]isro[dot]gov[dot]in <br>
+                    </address>
+                </div>
+                <div class="list">
+                    <ul>
+
+                        <li>> RTI</li>
+                        <li>> Feedback</li>
+                        <li>> Contact us</li>
+                        <li>> FAQ</li>
+                        <li>> Website Policy</li>
+                        <li>> Copyright Policy</li>
+                        <li id="lineheight">> NM2.0 & NSpD2025 <br> Programme Schedule</li>
+                    </ul>
+                    <ul>
+                        <li>> Hyper Linking Policy</li>
+                        <li>> Terms of Use</li>
+                        <li>> Archives</li>
+                        <li>> Web Information Manager</li>
+                        <li>> Space Policy</li>
+                        <li>> Parliament Questions</li>
+                        <li>> PIB</li>
+                    </ul>
+                    <ul>
+                        <li>> e-Saral Hindi Vakyakosh</li>
+                        <li>> Related links</li>
+                        <li id="lineheight">> Check Your 7th CPC <br> Pension Revision Status</li>
+                        <li>> Pensioners' Portal</li>
+                        <li>> Site Map</li>
+                        <li>> Help</li>
+                    </ul>
+                </div>
+                <div id="missions">
+                    <img src="https://www.isro.gov.in/media_isro/image/indiagov_logo.jpg.webp" alt="" height="30px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/india_code_logo.jpg.webp" alt="" height="50px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/logo_IYC25.png" alt="" height="70px"
+                        width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/STQC.jpg.webp" alt="" height="70px" width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Chandrayaan3LogoVector.png" alt=""
+                        height="60px" width="140px">
+                </div>
+            </div>
+            <div id="lastupdate">
+                <span>Last updated on : Sat Oct 18 2025 19:58:22 GMT+0530 (India Standard Time)</span>
+            </div>
+            <div id="copyright">
+                <h4>© Copyright 2023 <b>ISRO</b>. All Rights Reserved</h4>
+                <h5>Designed by CITG/MSA VSSC/ISRO
+                </h5>
+            </div>
+            
+            <div id="nevigateup">
+                <img src="./Up-arrow.png" alt="">
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>

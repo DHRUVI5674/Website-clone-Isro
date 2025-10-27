@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Space Research Organisation</title>
+    <link rel="icon" href="https://wallpapercave.com/wp/wp4981187.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .isro {
+            height: 200vh;
+            width: 100vw;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #174973;
+            height: 40px;
+            width: 100vw;
+            padding: 10px;
+            align-items: center;
+        }
+
+        nav ul {
+            background-color: #174973;
+            display: flex;
+            list-style-type: none;
+            gap: 10px;
+            font-size: 18px;
+            color: white;
+        }
+
+        .header {
+            height: 15vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .header img {
+            height: 12vh;
+            width: 80vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            height: 6vh;
+            border-bottom: 4px solid lightgray;
+            width: 100vw;
+            background-color: #174973;
+        }
+
+        #navbar {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            list-style-type: none;
+            background-color: #174973;
+            color: white;
+            font-size: 18px;
+        }
+
+        .navbar img {
+            height: 15px;
+            width: 15px;
+            padding-top: 3px;
+        }
+
+        .updates {
+            height: 10vh;
+            width: 100vw;
+            background-color: rgb(41, 41, 79);
+        }
+
+        #Search {
+            height: 25px;
+            width: 150px;
+            padding: 7px;
+            font-size: 16px;
+            border-radius: 15px;
+        }
+
+        #align {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .searchimg {
+            height: 20px;
+            width: 20px;
+        }
+
+        .video video {
+            height: 100vh;
+            width: 100%;
+        }
+
+        #accer {
+            z-index: 3;
+        }
+
+        #accer img {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            position: fixed;
+            top: 40vh;
+            left: 0;
+            z-index: 2;
+        }
+
+        .reference {
+            height: 52vh;
+            width: 100vw;
+            background-color: #020C44;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            font-size: 15px;
+            padding: 2vw;
+        }
+
+        #reference {
+            background-color: #020C44;
+            position:absolute;
+            top:130vh;
+        }
+
+        .list {
+            display: flex;
+            gap: 30px;
+        }
+
+        .list ul {
+            list-style-type: none;
+            line-height: 45px;
+        }
+
+        address {
+            height: 16vh;
+            width: 25vw;
+            border-bottom: 5px solid white;
+            background-color: #174973;
+            font-style: normal;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .address h2 {
+            margin-bottom: 2vh;
+        }
+
+        #missions {
+            height: 40vh;
+            width: 15vw;
+        }
+
+        #lineheight {
+            margin-top: 10px;
+            line-height: 17px;
+        }
+
+        #lastupdate {
+            color: greenyellow;
+            display: flex;
+            justify-self: end;
+            align-self: center;
+            margin: -3vw 5vw 2vw 0;
+        }
+
+        #copyright {
+            height: 10vh;
+            color: white;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        .updates {
+            padding: 15px;
+            position: absolute;
+            top: 25.6vh;
+            z-index: 1;
+
+        }
+
+        .updates h3 {
+            color: yellow;
+            font-weight: 300;
+            display: flex;
+            justify-self: center;
+
+        }
+
+        #flash {
+            color: orange;
+        }
+
+        #dashedborder {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            top: 3vh;
+            z-index: 1;
+        }
+
+        #dashedborder span {
+            height: 4px;
+            width: 30px;
+            border: 4px solid blue;
+            z-index: 1;
+        }
+
+        .newsupdate {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .newsupdate h2 {
+            color: #020C44;
+            margin-bottom: 15px;
+        }
+
+        .newsupdate iframe {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        .newsupdate img {
+            width: 45vw;
+            height: 28vh;
+        }
+
+        #span {
+            position: absolute;
+            bottom: 6vh;
+            width: 45vw;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        #span span {
+            height: 1vh;
+            width: 3vw;
+            border: 5px solid blue;
+        }
+
+        #arrowimg1 {
+            height: 45px;
+            width: 45px;
+            transform: rotate(90deg);
+            background-color: rgb(119, 119, 119);
+            position: absolute;
+            top: 20vh;
+            left: 52vw;
+        }
+
+        #arrowimg2 {
+            height: 45px;
+            width: 45px;
+            transform: rotate(-90deg);
+            background-color: rgb(119, 119, 119);
+            position: absolute;
+            top: 20vh;
+            right: 5vw;
+        }
+
+        #nevigateup {
+            position: sticky;
+            right: 20px;
+            bottom: 20px;
+            display: flex;
+            justify-self: flex-end;
+            height: 50px;
+            width: 50px;
+            border: 2px solid white;
+        }
+#about{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #about ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #about ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(2):hover #about{
+             display: block;
+        }
+        #activities{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:20vw;
+        }
+        #activities ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #activities ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(3):hover #activities{
+             display: block;
+        }
+        #service{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+             height:500vh;
+            width:25vw;
+        }
+        #service ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #service ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(4):hover #service{
+             display: block;
+        }
+        #programs{
+            display: none;
+            list-style-type: none;
+             height:500vh;
+            width:15vw;
+        }
+        #programs ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #programs ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(5):hover #programs{
+             display: block;
+        }
+        #resourses{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:20vw;
+        }
+        #resourses ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #resourses ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(6):hover #resourses{
+             display: block;
+        }
+        #engagements{
+            display: none;
+            list-style-type: none;
+            z-index: 20;
+            height:500vh;
+            width:15vw;
+        }
+        #engagements ul{
+            position:absolute;
+            background-color: azure;
+              list-style-type: none;
+              color:black;
+              font-size: 16px;
+              border-bottom:2px solid blue;
+              border-top:2px solid blue;
+        }
+        #engagements ul li{
+            border:1px solid black;
+            padding: 10px;
+        }
+        #navbar li:nth-child(7):hover #engagements{
+             display: block;
+        }
+        .updates {
+            padding: 15px;
+            position:absolute;
+            top:25.6vh;
+            z-index: 10;
+        }
+
+        .updates h3 {
+            color: yellow;
+            font-weight: 300;
+            display: flex;
+            justify-self: center;
+
+        }
+
+        #flash {
+            color: orange;
+        }
+
+        #dashedborder {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            top: 3vh;
+            z-index: 1;
+        }
+
+        #dashedborder span {
+            height: 4px;
+            width: 30px;
+            border: 4px solid blue;
+            z-index: 1;
+        }
+        #about, #activities, #service, #programs, #resourses, #engagements {
+  position: absolute;
+  z-index: 20;
+}
+        .aboutisro{
+            position:relative;
+            top:10vh;
+            height:95vh;
+            width:100vw;
+            background-color: #174973;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 17px;
+        }
+        #gray{
+            background-color: rgb(206, 206, 206);
+            height:82vh;
+            width:90vw;
+            border-radius: ;
+        }
+        #para{
+            background-color: white;
+            border-radius: 10px;
+            height:68vh;
+            width:85vw;
+            padding: 10px;
+            margin-left: 4.5vh;
+            box-shadow: 0px 3px 10px 0px rgb(184, 184, 82);
+            border-left: 5px dotted gray;
+        }
+        #aboutdisplay{
+            display: flex;
+            justify-content: space-between;
+            margin:2vw;
+        }
+        a{
+    text-decoration: none;
+    color: black;
+}
+#home{
+    color: white;
+}
+#home:hover{
+    color:orange;
+}
+#navbar li:hover{
+    color: orange;
+}
+    </style>
+</head>
+
+
+
+
+
+
+<body>
+    <div class="isro">
+        <div id="accer"><img src="https://www.isro.gov.in/media_isro/image/accer.png.webp" alt=""></div>
+        <nav>
+            <ul>
+                <li>English | </li>
+                <li>हिंदी | </li>
+                <li>Sitemap | </li>
+                <li>Contact us | </li>
+                <li>Feedback | </li>
+                <li>RTI | </li>
+                <li>Career | </li>
+                <li>Tender | </li>
+                <li>FAQ </li>
+            </ul>
+            <ul>
+                <li><img src="./Facebook.png" alt=""></li>
+                <li><img src="./Twitter.png" alt="" height="24px" width="24px"></li>
+                <li><img src="./Youtube.png" alt=""></li>
+                <li><img src="./Instagram.png" alt=""></li>
+                <li>A+</li>
+                <li>A</li>
+                <li>A-</li>
+                <li>Skip to main content</li>
+            </ul>
+        </nav>
+        <section>
+            <div class="header">
+                <img src="https://www.isro.gov.in/media_isro/image/isromainBanner_NSPD25.png.webp" alt="">
+            </div>
+            <div class="navbar">
+                <ul id="navbar">
+                    <li><a href="./index.html" id="home">Home</a></li>
+                    <li class="aboutli">About <img src="./Down_Arrow.png" alt="">
+                        <div id="about">
+                            <ul>
+                                <li>Profile</li>
+                                <li>Vision-Mission-Objectives</li>
+                                <li>Citizen charter</li>
+                                <li>Organisation structure</li>
+                                <li>DoS Centers/uunits/enterprises</li>
+                                <li>Former Secretaries/Chairmen</li>
+                                <li>Space Commission</li>
+                                <li>Autonomous</li>
+                                <li>Genesis</li>
+                                <li>Timeline</li>
+                                <li>Who's who</li>
+                                <li>Contact us</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Activities <img src="./Down_Arrow.png" alt="">
+                        <div id="activities">
+                            <ul>
+                                <li>Missions accomplished</li>
+                                <li>Upcoming Missions</li>
+                                <li>Science</li>
+                                <li>Space Application</li>
+                                <li>Research & Development</li>
+                                <li>Gaganyaan</li>
+                                <li>Ground Segment activities</li>
+                                <li>Promotion & Authorisation</li>
+                                <li>International co-operation</li>
+                                <li>Capacity building</li>
+                                <li>Training</li>
+                                <li>Outreach</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Services <img src="./Down_Arrow.png" alt="">
+                        <div id="service">
+                            <ul>
+                                <li>Launch service</li>
+                                <li>Satellite: system,bus,sub-system,testing</li>
+                                <li>Mission support</li>
+                                <li>Ground system support</li>
+                                <li>Satellite Communication & lease of transponders</li>
+                                <li>Space based Earth observation: Bhuvan & Bhoonidhi</li>
+                                <li>Satellite Navigation services</li>
+                                <li>Meterological & Oceanographic Satellite Data</li>
+                                <li>Disaster Management: National & International</li>
+                                <li>Aerial Services & Digital Mapping</li>
+                                <li>North-East India region specific application Services</li>
+                                <li>VEDAS services</li>
+                                <li>Transfer Orbit Services</li>
+                                <li>Satellite aided search & rescue</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Programs <img src="./Down_Arrow.png" alt="">
+                        <div id="programs">
+                            <ul>
+                                <li>Academic courses</li>
+                                <li>Conference Grants</li>
+                                <li>Fellowships</li>
+                                <li>Space merchandise</li>
+                                <li><a href="./page3.html">Space Tutor</a></li>
+                                <li>Space on wheels</li>
+                                <li>Student Satellite</li>
+                                <li>Technology Transfer</li>
+                                <li>UNNATI</li>
+                                <li>YUVIKA</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Resourses <img src="./Down_Arrow.png" alt="">
+                        <div id="resourses">
+                            <ul>
+                                <li>Atlases: River basin</li>
+                                <li>Bhuvan</li>
+                                <li>Database for Emergency Management</li>
+                                <li>FEAST Tool</li>
+                                <li>I-grasp</li>
+                                <li>Info for Climate & Environmrnt studies</li>
+                                <li>Landslide Atlas of India</li>
+                                <li>Meterology & Oceangraphic data</li>
+                                <li>Mobile Apps</li>
+                                <li>Monthly Summary of DOS</li>
+                                <li>MOSDAS</li>
+                                <li>NAVIC Time</li>
+                                <li>Publications</li>
+                                <li>School Bhuvan - NCERT</li>
+                                <li>Science Data</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Engagements <img src="./Down_Arrow.png" alt="">
+                        <div id="engagements">
+                            <ul>
+                                <li>Academia</li>
+                                <li>Ask an expert</li>
+                                <li>Educators</li>
+                                <li>Industry</li>
+                                <li>Internship & Projects</li>
+                                <li>Join ISRO</li>
+                                <li>Media</li>
+                                <li>Researchers</li>
+                                <li>Start-ups</li>
+                                <li>Students</li>
+                                <li>Training</li>
+                                <li>Visitors</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <div id="align">
+                    <input type="text" placeholder="search" id="Search">
+                    <img src="./Search.png" alt="" id="searchimg">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="updates">
+                <h3><span id="flash">Flash News:</span> Concluding Session - National Meet 2025, on Aug 22, 2025 at
+                    17:00</h3>
+                <div id="dashedborder">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div>
+
+            </div>
+        </section>
+        <section class="aboutisro">
+            <div id="gray">
+            <div id="aboutdisplay">
+                <h2>About ISRO</h2>
+                <h4>Home/About/Profile</h4>
+            </div>
+            <div id="para">
+                Indian Space Research Organisation (ISRO) is the space agency of India. The organisation is involved in
+                science, engineering and technology to harvest the benefits of outer space for India and the mankind.
+                ISRO is a major constituent of the Department of Space (DOS), Government of India. The department
+                executes the Indian Space Programme primarily through various Centres or units within ISRO.<br><br>
+
+                ISRO was previously the Indian National Committee for Space Research (INCOSPAR), set up by the
+                Government of India in 1962, as envisioned by Dr. VikramA Sarabhai. ISRO was formed on August 15, 1969
+                and superseded INCOSPAR with an expanded role to harness space technology. DOS was set up and ISRO was
+                brought under DOS in 1972.<br><br>
+
+                The prime objective of ISRO/DOS is the development and application of space technology for various
+                national needs. To fulfil this objective, ISRO has established major space systemsfor communication,
+                television broadcasting and meteorological services; resources monitoring and management; space-based
+                navigation services. ISRO has developed satellite launch vehicles, PSLV and GSLV, to place the
+                satellites in the required orbits.<br><br>
+
+                Alongside its technological advancement, ISRO contributes to science and science education in the
+                country. Various dedicated research centres and autonomous institutions for remote sensing, astronomy
+                and astrophysics, atmospheric sciences and space sciences in general function under the aegis of
+                Department of Space. ISRO's own Lunar and interplanetary missions along with other scientific projects
+                encourage and promote science education, apart from providing valuable data to the scientific community
+                which in turn enriches science.<br><br>
+
+                ISRO has its headquarters in Bengaluru. Its activities are spread across various centres and units.
+                Launch Vehicles are built at VikramSarabhai Space Centre (VSSC), Thiruvananthapuram; Satellites are
+                designed and developed at U R Rao Satellite Centre (URSC), Bengalure; Integration and launching of
+                satellites and launch vehicles are carried out from Satish Dhawan Space Centre (SDSC), Sriharikota;
+                Development of liquid stages including cryogenic stage is carried out at Liquid Propulsion Systems
+                Centre (LPSC), Valiamala& Bengaluru; Sensors for Communication and Remote Sensing satellites and
+                application aspects of the space technology are taken up at Space Applications Centre (SAC), Ahmedabad
+                and Remote Sensing satellite data reception processing and dissemination is entrusted to National Remote
+                Sensing Centre (NRSC), Hyderabad.<br><br>
+
+                The activities of ISRO are guided by its Chairman, who would also be the secretary of DOS and Chairman
+                of Space commission – the apex body that formulates the policies and overseas the implementation of the
+                Indian Space Programme.<br><br>
+            </div>
+            </div>
+        </section>
+
+        <section id="reference">
+            <div class="reference">
+                <div class="address">
+                    <h2>Address</h2>
+                    <address>
+                        ISRO Headquarters, Antariksh Bhavan, New BEL Road<br>
+                        Bengaluru-560 094 <br>
+
+                        Phone: +91 80 22172294 / 96 <br>
+                        Email: isropr[at]isro[dot]gov[dot]in <br>
+                    </address>
+                </div>
+                <div class="list">
+                    <ul>
+
+                        <li>> RTI</li>
+                        <li>> Feedback</li>
+                        <li>> Contact us</li>
+                        <li>> FAQ</li>
+                        <li>> Website Policy</li>
+                        <li>> Copyright Policy</li>
+                        <li id="lineheight">> NM2.0 & NSpD2025 <br> Programme Schedule</li>
+                    </ul>
+                    <ul>
+                        <li>> Hyper Linking Policy</li>
+                        <li>> Terms of Use</li>
+                        <li>> Archives</li>
+                        <li>> Web Information Manager</li>
+                        <li>> Space Policy</li>
+                        <li>> Parliament Questions</li>
+                        <li>> PIB</li>
+                    </ul>
+                    <ul>
+                        <li>> e-Saral Hindi Vakyakosh</li>
+                        <li>> Related links</li>
+                        <li id="lineheight">> Check Your 7th CPC <br> Pension Revision Status</li>
+                        <li>> Pensioners' Portal</li>
+                        <li>> Site Map</li>
+                        <li>> Help</li>
+                    </ul>
+                </div>
+                <div id="missions">
+                    <img src="https://www.isro.gov.in/media_isro/image/indiagov_logo.jpg.webp" alt="" height="30px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/india_code_logo.jpg.webp" alt="" height="50px"
+                        width="100px">
+                    <img src="https://www.isro.gov.in/media_isro/image/logo_IYC25.png" alt="" height="70px"
+                        width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/STQC.jpg.webp" alt="" height="70px" width="70px">
+                    <img src="https://www.isro.gov.in/media_isro/image/index/Chandrayaan3LogoVector.png" alt=""
+                        height="60px" width="140px">
+                </div>
+            </div>
+            <div id="lastupdate">
+                <span>Last updated on : Sat Oct 18 2025 19:58:22 GMT+0530 (India Standard Time)</span>
+            </div>
+            <div id="copyright">
+                <h4>© Copyright 2023 <b>ISRO</b>. All Rights Reserved</h4>
+                <h5>Designed by CITG/MSA VSSC/ISRO
+                </h5>
+            </div>
+
+            <div id="nevigateup">
+                <img src="./Up-arrow.png" alt="">
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
